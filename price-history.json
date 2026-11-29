@@ -1159,6 +1159,296 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "models": [
+    {
+     "slug": "samsung-galaxy-s22-ultra",
+     "brand": "Samsung",
+     "model": "Galaxy S22 Ultra",
+     "price": 424999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-z-flip3-5g",
+     "brand": "Samsung",
+     "model": "Galaxy Z Flip3 5G",
+     "price": 199999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "motorola-moto-g32",
+     "brand": "Motorola",
+     "model": "Moto G32",
+     "price": 29999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-9-pro-5g",
+     "brand": "Realme",
+     "model": "9 Pro 5G",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-10c",
+     "brand": "Xiaomi",
+     "model": "Redmi 10C",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-f21-pro",
+     "brand": "Oppo",
+     "model": "F21 Pro",
+     "price": 89999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-11i",
+     "brand": "Huawei",
+     "model": "Nova 11i",
+     "price": 88999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oneplus-nord-2t",
+     "brand": "OnePlus",
+     "model": "Nord 2T",
+     "price": 79999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-9-pro-plus-5g",
+     "brand": "Realme",
+     "model": "9 Pro+ 5G",
+     "price": 95999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s21-plus",
+     "brand": "Samsung",
+     "model": "Galaxy S21+",
+     "price": 184999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s21-ultra",
+     "brand": "Samsung",
+     "model": "Galaxy S21 Ultra",
+     "price": 242999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-note-20-ultra",
+     "brand": "Samsung",
+     "model": "Galaxy Note 20 Ultra",
+     "price": 219999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-mi-11",
+     "brand": "Xiaomi",
+     "model": "Mi 11",
+     "price": 144999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-10-pro",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 10 Pro",
+     "price": 50999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-poco-f3",
+     "brand": "Xiaomi",
+     "model": "Poco F3",
+     "price": 55999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-poco-m3",
+     "brand": "Xiaomi",
+     "model": "Poco M3",
+     "price": 25999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-x20",
+     "brand": "Nokia",
+     "model": "X20",
+     "price": 54999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-xr20",
+     "brand": "Nokia",
+     "model": "XR20",
+     "price": 89999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-9-se",
+     "brand": "Huawei",
+     "model": "Nova 9 SE",
+     "price": 54999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-9",
+     "brand": "Huawei",
+     "model": "Nova 9",
+     "price": 107999,
+     "status": "Discontinued"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "models": [
+    {
+     "slug": "samsung-galaxy-s20",
+     "brand": "Samsung",
+     "model": "Galaxy S20",
+     "price": 170999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-m32",
+     "brand": "Samsung",
+     "model": "Galaxy M32",
+     "price": 32999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-mi-11-lite",
+     "brand": "Xiaomi",
+     "model": "Mi 11 Lite",
+     "price": 45999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-mi-10t",
+     "brand": "Xiaomi",
+     "model": "Mi 10T",
+     "price": 62999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-9-pro",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 9 Pro",
+     "price": 43999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-poco-x3-nfc",
+     "brand": "Xiaomi",
+     "model": "Poco X3 NFC",
+     "price": 41999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-g20",
+     "brand": "Nokia",
+     "model": "G20",
+     "price": 23500,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-g11",
+     "brand": "Nokia",
+     "model": "G11",
+     "price": 24999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-zero-x-pro",
+     "brand": "Infinix",
+     "model": "Zero X Pro",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-note-10-pro",
+     "brand": "Infinix",
+     "model": "Note 10 Pro",
+     "price": 38999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-note-40s",
+     "brand": "Infinix",
+     "model": "Note 40S",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v21",
+     "brand": "Vivo",
+     "model": "V21",
+     "price": 59999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y33s",
+     "brand": "Vivo",
+     "model": "Y33s",
+     "price": 51999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v29e",
+     "brand": "Vivo",
+     "model": "V29e",
+     "price": 79999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-6",
+     "brand": "Oppo",
+     "model": "Reno 6",
+     "price": 64999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-5",
+     "brand": "Oppo",
+     "model": "Reno 5",
+     "price": 55999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-f19-pro",
+     "brand": "Oppo",
+     "model": "F19 Pro",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-7",
+     "brand": "Oppo",
+     "model": "Reno 7",
+     "price": 74999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-8-pro",
+     "brand": "Oppo",
+     "model": "Reno 8 Pro",
+     "price": 99999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-7-pro",
+     "brand": "Realme",
+     "model": "7 Pro",
+     "price": 49999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
