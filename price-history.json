@@ -1594,6 +1594,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "models": [
+    {
+     "slug": "samsung-galaxy-a51",
+     "brand": "Samsung",
+     "model": "Galaxy A51",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a22",
+     "brand": "Samsung",
+     "model": "Galaxy A22",
+     "price": 59999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a13",
+     "brand": "Samsung",
+     "model": "Galaxy A13",
+     "price": 44999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s10",
+     "brand": "Samsung",
+     "model": "Galaxy S10",
+     "price": 144999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-9a",
+     "brand": "Xiaomi",
+     "model": "Redmi 9A",
+     "price": 15599,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y21",
+     "brand": "Vivo",
+     "model": "Y21",
+     "price": 59699,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y51",
+     "brand": "Vivo",
+     "model": "Y51",
+     "price": 32999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oneplus-8",
+     "brand": "OnePlus",
+     "model": "8",
+     "price": 83099,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-p40-lite",
+     "brand": "Huawei",
+     "model": "P40 Lite",
+     "price": 54999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-3",
+     "brand": "Oppo",
+     "model": "Reno3",
+     "price": 46999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-y70",
+     "brand": "Huawei",
+     "model": "Nova Y70",
+     "price": 34999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y35",
+     "brand": "Vivo",
+     "model": "Y35",
+     "price": 79999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno8-t-5g",
+     "brand": "Oppo",
+     "model": "Reno8 T 5G",
+     "price": 84999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-note-11",
+     "brand": "Infinix",
+     "model": "Note 11",
+     "price": 28999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-pova-neo-2",
+     "brand": "Tecno",
+     "model": "Pova Neo 2",
+     "price": 41999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-g21",
+     "brand": "Nokia",
+     "model": "G21",
+     "price": 29999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-y7p",
+     "brand": "Huawei",
+     "model": "Y7p",
+     "price": 28999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-p55",
+     "brand": "Itel",
+     "model": "P55",
+     "price": 27999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-10s",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 10S",
+     "price": 37999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-zero-5g",
+     "brand": "Infinix",
+     "model": "Zero 5G",
+     "price": 49999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
