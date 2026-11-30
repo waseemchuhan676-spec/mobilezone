@@ -1449,6 +1449,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "models": [
+    {
+     "slug": "samsung-galaxy-a71",
+     "brand": "Samsung",
+     "model": "Galaxy A71",
+     "price": 56999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-m51",
+     "brand": "Samsung",
+     "model": "Galaxy M51",
+     "price": 61999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s20-fe",
+     "brand": "Samsung",
+     "model": "Galaxy S20 FE",
+     "price": 122499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-note-10",
+     "brand": "Samsung",
+     "model": "Galaxy Note 10",
+     "price": 169999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-10",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 10",
+     "price": 31999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-mi-11t-pro",
+     "brand": "Xiaomi",
+     "model": "Mi 11T Pro",
+     "price": 109999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-8-pro",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 8 Pro",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno4-pro",
+     "brand": "Oppo",
+     "model": "Reno4 Pro",
+     "price": 84999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-f17",
+     "brand": "Oppo",
+     "model": "F17",
+     "price": 37999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v21e",
+     "brand": "Vivo",
+     "model": "V21e",
+     "price": 46999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v20-se",
+     "brand": "Vivo",
+     "model": "V20 SE",
+     "price": 41999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-gt-master-edition",
+     "brand": "Realme",
+     "model": "GT Master Edition",
+     "price": 76999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-note-12",
+     "brand": "Infinix",
+     "model": "Note 12",
+     "price": 54999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-smart-7",
+     "brand": "Infinix",
+     "model": "Smart 7",
+     "price": 25999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "honor-50-lite",
+     "brand": "Honor",
+     "model": "50 Lite",
+     "price": 60000,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-x10",
+     "brand": "Nokia",
+     "model": "X10",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oneplus-9r",
+     "brand": "OnePlus",
+     "model": "9R",
+     "price": 83000,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-8i",
+     "brand": "Huawei",
+     "model": "Nova 8i",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-y9a",
+     "brand": "Huawei",
+     "model": "Y9a",
+     "price": 43999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a54",
+     "brand": "Oppo",
+     "model": "A54",
+     "price": 59999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
