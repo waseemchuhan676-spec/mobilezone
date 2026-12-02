@@ -1739,6 +1739,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "models": [
+    {
+     "slug": "samsung-galaxy-a12",
+     "brand": "Samsung",
+     "model": "Galaxy A12",
+     "price": 24999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a31",
+     "brand": "Samsung",
+     "model": "Galaxy A31",
+     "price": 36999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-11s",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 11S",
+     "price": 44999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-10",
+     "brand": "Xiaomi",
+     "model": "Redmi 10",
+     "price": 28499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y22",
+     "brand": "Vivo",
+     "model": "Y22",
+     "price": 45999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y16",
+     "brand": "Vivo",
+     "model": "Y16",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-camon-18",
+     "brand": "Tecno",
+     "model": "Camon 18",
+     "price": 30000,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-p30-lite",
+     "brand": "Huawei",
+     "model": "P30 Lite",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a70",
+     "brand": "Samsung",
+     "model": "Galaxy A70",
+     "price": 59999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a50",
+     "brand": "Samsung",
+     "model": "Galaxy A50",
+     "price": 48999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-poco-m3-pro-5g",
+     "brand": "Xiaomi",
+     "model": "Poco M3 Pro 5G",
+     "price": 32999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-9",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 9",
+     "price": 31999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-8",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 8",
+     "price": 29999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a55",
+     "brand": "Oppo",
+     "model": "A55",
+     "price": 32999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v23e",
+     "brand": "Vivo",
+     "model": "V23e",
+     "price": 64999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y53s",
+     "brand": "Vivo",
+     "model": "Y53s",
+     "price": 40999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-hot-11",
+     "brand": "Infinix",
+     "model": "Hot 11",
+     "price": 23999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-camon-19",
+     "brand": "Tecno",
+     "model": "Camon 19",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a04",
+     "brand": "Samsung",
+     "model": "Galaxy A04",
+     "price": 35499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-10a",
+     "brand": "Xiaomi",
+     "model": "Redmi 10A",
+     "price": 32999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
