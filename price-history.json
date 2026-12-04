@@ -2029,6 +2029,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "models": [
+    {
+     "slug": "samsung-galaxy-f22",
+     "brand": "Samsung",
+     "model": "Galaxy F22",
+     "price": 27999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-m31s",
+     "brand": "Samsung",
+     "model": "Galaxy M31s",
+     "price": 47999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a03",
+     "brand": "Samsung",
+     "model": "Galaxy A03",
+     "price": 27999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-m02s",
+     "brand": "Samsung",
+     "model": "Galaxy M02s",
+     "price": 21999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-12c",
+     "brand": "Xiaomi",
+     "model": "Redmi 12C",
+     "price": 26800,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-poco-m4-pro-5g",
+     "brand": "Xiaomi",
+     "model": "Poco M4 Pro 5G",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y15s",
+     "brand": "Vivo",
+     "model": "Y15s",
+     "price": 29499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y15",
+     "brand": "Vivo",
+     "model": "Y15",
+     "price": 25999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a16",
+     "brand": "Oppo",
+     "model": "A16",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a17",
+     "brand": "Oppo",
+     "model": "A17",
+     "price": 36999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-8i",
+     "brand": "Realme",
+     "model": "8i",
+     "price": 31999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-camon-16",
+     "brand": "Tecno",
+     "model": "Camon 16",
+     "price": 33999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-spark-7",
+     "brand": "Tecno",
+     "model": "Spark 7",
+     "price": 15500,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-spark-8",
+     "brand": "Tecno",
+     "model": "Spark 8",
+     "price": 19999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-spark-9",
+     "brand": "Tecno",
+     "model": "Spark 9",
+     "price": 23999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-pova-neo",
+     "brand": "Tecno",
+     "model": "Pova Neo",
+     "price": 34999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-zero-8",
+     "brand": "Infinix",
+     "model": "Zero 8",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-note-10",
+     "brand": "Infinix",
+     "model": "Note 10",
+     "price": 27999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-zero-x",
+     "brand": "Infinix",
+     "model": "Zero X",
+     "price": 41999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-y7a",
+     "brand": "Huawei",
+     "model": "Y7a",
+     "price": 35999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
