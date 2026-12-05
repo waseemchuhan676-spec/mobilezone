@@ -2174,6 +2174,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "models": [
+    {
+     "slug": "samsung-galaxy-m36-5g",
+     "brand": "Samsung",
+     "model": "Galaxy M36 5G",
+     "price": 59999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-12",
+     "brand": "Xiaomi",
+     "model": "12",
+     "price": 179999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-hot-10-play",
+     "brand": "Infinix",
+     "model": "Hot 10 Play",
+     "price": 15999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a77s",
+     "brand": "Oppo",
+     "model": "A77s",
+     "price": 74999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-camon-17-pro",
+     "brand": "Tecno",
+     "model": "Camon 17 Pro",
+     "price": 31999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-10",
+     "brand": "Huawei",
+     "model": "nova 10",
+     "price": 128999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-c75-4g",
+     "brand": "Realme",
+     "model": "C75 4G",
+     "price": 46999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-70",
+     "brand": "Honor",
+     "model": "70",
+     "price": 80999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-note-11s",
+     "brand": "Infinix",
+     "model": "Note 11s",
+     "price": 35999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-f36-5g",
+     "brand": "Samsung",
+     "model": "Galaxy F36 5G",
+     "price": 69999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-note-15-pro-5g",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 15 Pro 5G",
+     "price": 100999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-camon-18p",
+     "brand": "Tecno",
+     "model": "Camon 18P",
+     "price": 35999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "motorola-moto-g82-5g",
+     "brand": "Motorola",
+     "model": "Moto G82 5G",
+     "price": 73999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-13-pro-5g",
+     "brand": "Realme",
+     "model": "13 Pro 5G",
+     "price": 89999,
+     "status": "Import"
+    },
+    {
+     "slug": "infinix-hot-10",
+     "brand": "Infinix",
+     "model": "Hot 10",
+     "price": 20999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-rs4",
+     "brand": "Itel",
+     "model": "RS4",
+     "price": 31999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-z-flip7",
+     "brand": "Samsung",
+     "model": "Galaxy Z Flip7",
+     "price": 389999,
+     "status": "Import"
+    },
+    {
+     "slug": "tecno-pova-4",
+     "brand": "Tecno",
+     "model": "Pova 4",
+     "price": 48999,
+     "status": "Official"
+    },
+    {
+     "slug": "nokia-g22",
+     "brand": "Nokia",
+     "model": "G22",
+     "price": 45999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-12-pro-5g",
+     "brand": "Oppo",
+     "model": "Reno 12 Pro 5G",
+     "price": 168999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
