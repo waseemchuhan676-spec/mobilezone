@@ -2319,6 +2319,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "models": [
+    {
+     "slug": "infinix-hot-11-play",
+     "brand": "Infinix",
+     "model": "Hot 11 Play",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s25-plus",
+     "brand": "Samsung",
+     "model": "Galaxy S25+",
+     "price": 309999,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-note-20",
+     "brand": "Samsung",
+     "model": "Galaxy Note 20",
+     "price": 179999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-f55-5g",
+     "brand": "Samsung",
+     "model": "Galaxy F55 5G",
+     "price": 79999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-m53-5g",
+     "brand": "Samsung",
+     "model": "Galaxy M53 5G",
+     "price": 69999,
+     "status": "Import"
+    },
+    {
+     "slug": "infinix-hot-9-play",
+     "brand": "Infinix",
+     "model": "Hot 9 Play",
+     "price": 15999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-hot-9",
+     "brand": "Infinix",
+     "model": "Hot 9",
+     "price": 17499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-zero-8i",
+     "brand": "Infinix",
+     "model": "Zero 8i",
+     "price": 34999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-spark-8c",
+     "brand": "Tecno",
+     "model": "Spark 8C",
+     "price": 24999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-camon-20-premier-5g",
+     "brand": "Tecno",
+     "model": "Camon 20 Premier 5G",
+     "price": 124999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-find-x8",
+     "brand": "Oppo",
+     "model": "Find X8",
+     "price": 183999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-v40e",
+     "brand": "Vivo",
+     "model": "V40e",
+     "price": 99999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v25-pro",
+     "brand": "Vivo",
+     "model": "V25 Pro",
+     "price": 139999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-gt-7",
+     "brand": "Realme",
+     "model": "GT 7",
+     "price": 199999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-13-plus-5g",
+     "brand": "Realme",
+     "model": "13 Plus 5G",
+     "price": 89999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-x7a",
+     "brand": "Honor",
+     "model": "X7a",
+     "price": 41999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-a60",
+     "brand": "Itel",
+     "model": "A60",
+     "price": 23999,
+     "status": "Official"
+    },
+    {
+     "slug": "nokia-c22",
+     "brand": "Nokia",
+     "model": "C22",
+     "price": 24999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-nord-2-5g",
+     "brand": "OnePlus",
+     "model": "Nord 2 5G",
+     "price": 75499,
+     "status": "Official"
+    },
+    {
+     "slug": "motorola-moto-g13",
+     "brand": "Motorola",
+     "model": "Moto G13",
+     "price": 39999,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
