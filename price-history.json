@@ -2464,6 +2464,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "models": [
+    {
+     "slug": "samsung-galaxy-a52-5g",
+     "brand": "Samsung",
+     "model": "Galaxy A52 5G",
+     "price": 65999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-mate-50-pro",
+     "brand": "Huawei",
+     "model": "Mate 50 Pro",
+     "price": 234999,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-s22-plus-5g",
+     "brand": "Samsung",
+     "model": "Galaxy S22+ 5G",
+     "price": 208999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s21-plus-5g",
+     "brand": "Samsung",
+     "model": "Galaxy S21+ 5G",
+     "price": 184999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-smart-10-hd",
+     "brand": "Infinix",
+     "model": "Smart 10 HD",
+     "price": 23499,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-smart-7-hd",
+     "brand": "Infinix",
+     "model": "Smart 7 HD",
+     "price": 18999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-pova-7-pro-5g",
+     "brand": "Tecno",
+     "model": "Pova 7 Pro 5G",
+     "price": 64999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-city-100",
+     "brand": "Itel",
+     "model": "City 100",
+     "price": 26999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-city-200",
+     "brand": "Itel",
+     "model": "City 200",
+     "price": 39999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-15-pro",
+     "brand": "Realme",
+     "model": "15 Pro",
+     "price": 159999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-10-pro",
+     "brand": "OnePlus",
+     "model": "10 Pro",
+     "price": 169999,
+     "status": "Official"
+    },
+    {
+     "slug": "xiaomi-13-lite",
+     "brand": "Xiaomi",
+     "model": "13 Lite",
+     "price": 124999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-12-plus",
+     "brand": "Realme",
+     "model": "12 Plus",
+     "price": 79999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "sony-xperia-5-v",
+     "brand": "Sony",
+     "model": "Xperia 5 V",
+     "price": 299999,
+     "status": "Official"
+    },
+    {
+     "slug": "sony-xperia-5-iv",
+     "brand": "Sony",
+     "model": "Xperia 5 IV",
+     "price": 219999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-reno-15",
+     "brand": "Oppo",
+     "model": "Reno 15",
+     "price": 179999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-v50-lite",
+     "brand": "Vivo",
+     "model": "V50 Lite",
+     "price": 73999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-v50-lite-5g",
+     "brand": "Vivo",
+     "model": "V50 Lite 5G",
+     "price": 89999,
+     "status": "Official"
+    },
+    {
+     "slug": "itel-a50c",
+     "brand": "Itel",
+     "model": "A50C",
+     "price": 14999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-a06-5g",
+     "brand": "Samsung",
+     "model": "Galaxy A06 5G",
+     "price": 30700,
+     "status": "Import"
+    }
+   ]
   }
  ]
 }
