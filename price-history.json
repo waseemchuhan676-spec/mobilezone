@@ -2609,6 +2609,151 @@
      "status": "Import"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "models": [
+    {
+     "slug": "google-pixel-10-pro",
+     "brand": "Google",
+     "model": "Pixel 10 Pro",
+     "price": 279999,
+     "status": "Official"
+    },
+    {
+     "slug": "google-pixel-10-pro-xl",
+     "brand": "Google",
+     "model": "Pixel 10 Pro XL",
+     "price": 349799,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-a26-5g",
+     "brand": "Samsung",
+     "model": "Galaxy A26 5G",
+     "price": 94999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-z-flip-6",
+     "brand": "Samsung",
+     "model": "Galaxy Z Flip 6",
+     "price": 384999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-z-fold-6",
+     "brand": "Samsung",
+     "model": "Galaxy Z Fold 6",
+     "price": 604999,
+     "status": "Official"
+    },
+    {
+     "slug": "xiaomi-redmi-note-14-pro-plus-5g",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 14 Pro+ 5G",
+     "price": 144999,
+     "status": "Official"
+    },
+    {
+     "slug": "poco-x7-pro",
+     "brand": "Poco",
+     "model": "X7 Pro",
+     "price": 139999,
+     "status": "Official"
+    },
+    {
+     "slug": "poco-f7-pro",
+     "brand": "Poco",
+     "model": "F7 Pro",
+     "price": 185999,
+     "status": "Official"
+    },
+    {
+     "slug": "poco-c85",
+     "brand": "Poco",
+     "model": "C85",
+     "price": 47999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-note-50s-5g",
+     "brand": "Infinix",
+     "model": "Note 50s 5G",
+     "price": 54999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-pova-7-ultra-5g",
+     "brand": "Tecno",
+     "model": "Pova 7 Ultra 5G",
+     "price": 99999,
+     "status": "Official"
+    },
+    {
+     "slug": "itel-p55-plus",
+     "brand": "Itel",
+     "model": "P55+",
+     "price": 32999,
+     "status": "Official"
+    },
+    {
+     "slug": "nokia-g60",
+     "brand": "Nokia",
+     "model": "G60",
+     "price": 78999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a5-pro-5g",
+     "brand": "Oppo",
+     "model": "A5 Pro 5G",
+     "price": 54999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-v50e",
+     "brand": "Vivo",
+     "model": "V50e",
+     "price": 108999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-y400",
+     "brand": "Vivo",
+     "model": "Y400",
+     "price": 69999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-x200-fe",
+     "brand": "Vivo",
+     "model": "X200 FE",
+     "price": 219999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-15t",
+     "brand": "Realme",
+     "model": "15T",
+     "price": 89999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-nord-5",
+     "brand": "OnePlus",
+     "model": "Nord 5",
+     "price": 121999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-c75",
+     "brand": "Realme",
+     "model": "C75",
+     "price": 46999,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
