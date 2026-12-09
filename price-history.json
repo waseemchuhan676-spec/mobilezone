@@ -2754,6 +2754,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "models": [
+    {
+     "slug": "samsung-galaxy-z-flip-7",
+     "brand": "Samsung",
+     "model": "Galaxy Z Flip 7",
+     "price": 389999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-z-fold-7",
+     "brand": "Samsung",
+     "model": "Galaxy Z Fold 7",
+     "price": 608999,
+     "status": "Official"
+    },
+    {
+     "slug": "apple-iphone-17-air",
+     "brand": "Apple",
+     "model": "iPhone 17 Air",
+     "price": 479999,
+     "status": "Official"
+    },
+    {
+     "slug": "google-pixel-9-pro-xl",
+     "brand": "Google",
+     "model": "Pixel 9 Pro XL",
+     "price": 263999,
+     "status": "Official"
+    },
+    {
+     "slug": "google-pixel-10-pro-fold",
+     "brand": "Google",
+     "model": "Pixel 10 Pro Fold",
+     "price": 509899,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-14t",
+     "brand": "Realme",
+     "model": "14T",
+     "price": 79999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-c71",
+     "brand": "Realme",
+     "model": "C71",
+     "price": 49999,
+     "status": "Official"
+    },
+    {
+     "slug": "xiaomi-redmi-note-14-5g",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 14 5G",
+     "price": 55999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-note-50x-5g",
+     "brand": "Infinix",
+     "model": "Note 50x 5G",
+     "price": 53999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-pova-7",
+     "brand": "Tecno",
+     "model": "Pova 7",
+     "price": 56999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-hot-60-5g",
+     "brand": "Infinix",
+     "model": "Hot 60 5G",
+     "price": 34999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-phantom-v-fold2",
+     "brand": "Tecno",
+     "model": "Phantom V Fold2",
+     "price": 369999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-pop-9-5g",
+     "brand": "Tecno",
+     "model": "Pop 9 5G",
+     "price": 31999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-12r",
+     "brand": "OnePlus",
+     "model": "12R",
+     "price": 139999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-reno-13-pro",
+     "brand": "Oppo",
+     "model": "Reno 13 Pro",
+     "price": 219999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-x200",
+     "brand": "Vivo",
+     "model": "X200",
+     "price": 214999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-v40-pro",
+     "brand": "Vivo",
+     "model": "V40 Pro",
+     "price": 164999,
+     "status": "Official"
+    },
+    {
+     "slug": "nothing-cmf-phone-1",
+     "brand": "Nothing",
+     "model": "CMF Phone 1",
+     "price": 84899,
+     "status": "Official"
+    },
+    {
+     "slug": "huawei-p60-pro",
+     "brand": "Huawei",
+     "model": "P60 Pro",
+     "price": 164999,
+     "status": "Official"
+    },
+    {
+     "slug": "sparx-neo-7-ultra",
+     "brand": "Sparx",
+     "model": "Neo 7 Ultra",
+     "price": 27499,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
