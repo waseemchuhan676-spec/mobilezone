@@ -2899,6 +2899,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "models": [
+    {
+     "slug": "samsung-galaxy-f23-5g",
+     "brand": "Samsung",
+     "model": "Galaxy F23 5G",
+     "price": 47999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-s20-ultra",
+     "brand": "Samsung",
+     "model": "Galaxy S20 Ultra",
+     "price": 226999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-z-fold-3",
+     "brand": "Samsung",
+     "model": "Galaxy Z Fold 3",
+     "price": 314999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-se-2022",
+     "brand": "Apple",
+     "model": "iPhone SE (2022)",
+     "price": 97999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-12-pro",
+     "brand": "Apple",
+     "model": "iPhone 12 Pro",
+     "price": 220899,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-note-60x",
+     "brand": "Realme",
+     "model": "Note 60x",
+     "price": 33999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-c75x",
+     "brand": "Realme",
+     "model": "C75x",
+     "price": 41999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-note-80",
+     "brand": "Realme",
+     "model": "Note 80",
+     "price": 42999,
+     "status": "Official"
+    },
+    {
+     "slug": "itel-a100",
+     "brand": "Itel",
+     "model": "A100",
+     "price": 34999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-hot-30-5g",
+     "brand": "Infinix",
+     "model": "Hot 30 5G",
+     "price": 44999,
+     "status": "Import"
+    },
+    {
+     "slug": "infinix-note-12-pro-5g",
+     "brand": "Infinix",
+     "model": "Note 12 Pro 5G",
+     "price": 45999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-spark-go-2024",
+     "brand": "Tecno",
+     "model": "Spark Go 2024",
+     "price": 21499,
+     "status": "Official"
+    },
+    {
+     "slug": "sparx-edge-20-pro",
+     "brand": "Sparx",
+     "model": "Edge 20 Pro",
+     "price": 42999,
+     "status": "Official"
+    },
+    {
+     "slug": "sparx-ultra-8",
+     "brand": "Sparx",
+     "model": "Ultra 8",
+     "price": 34999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-x90-pro",
+     "brand": "Vivo",
+     "model": "X90 Pro",
+     "price": 174999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y28s",
+     "brand": "Vivo",
+     "model": "Y28s",
+     "price": 44999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-12",
+     "brand": "OnePlus",
+     "model": "12",
+     "price": 209999,
+     "status": "Official"
+    },
+    {
+     "slug": "nothing-phone-3a-lite",
+     "brand": "Nothing",
+     "model": "Phone 3a Lite",
+     "price": 109899,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-x9d",
+     "brand": "Honor",
+     "model": "X9d",
+     "price": 154999,
+     "status": "Official"
+    },
+    {
+     "slug": "motorola-razr-50",
+     "brand": "Motorola",
+     "model": "Razr 50",
+     "price": 229999,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
