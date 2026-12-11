@@ -3044,6 +3044,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "models": [
+    {
+     "slug": "samsung-galaxy-s20-plus",
+     "brand": "Samsung",
+     "model": "Galaxy S20+",
+     "price": 187999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-super-26-ultra",
+     "brand": "Itel",
+     "model": "Super 26 Ultra",
+     "price": 61999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-50",
+     "brand": "Honor",
+     "model": "50",
+     "price": 69999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-x5-plus",
+     "brand": "Honor",
+     "model": "X5 Plus",
+     "price": 25999,
+     "status": "Official"
+    },
+    {
+     "slug": "motorola-edge-50-neo",
+     "brand": "Motorola",
+     "model": "Edge 50 Neo",
+     "price": 149999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-9-pro",
+     "brand": "OnePlus",
+     "model": "9 Pro",
+     "price": 164999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "sparx-neo-6",
+     "brand": "Sparx",
+     "model": "Neo 6",
+     "price": 16999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-y55",
+     "brand": "Vivo",
+     "model": "Y55",
+     "price": 75499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-gt-7-pro",
+     "brand": "Realme",
+     "model": "GT 7 Pro",
+     "price": 198999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-magic-7-pro",
+     "brand": "Honor",
+     "model": "Magic 7 Pro",
+     "price": 244799,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-s24-plus",
+     "brand": "Samsung",
+     "model": "Galaxy S24+",
+     "price": 414999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-m56-5g",
+     "brand": "Samsung",
+     "model": "Galaxy M56 5G",
+     "price": 82999,
+     "status": "Official"
+    },
+    {
+     "slug": "apple-iphone-15-plus",
+     "brand": "Apple",
+     "model": "iPhone 15 Plus",
+     "price": 384999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-16-plus",
+     "brand": "Apple",
+     "model": "iPhone 16 Plus",
+     "price": 361999,
+     "status": "Official"
+    },
+    {
+     "slug": "huawei-p30-pro",
+     "brand": "Huawei",
+     "model": "P30 Pro",
+     "price": 157600,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-13",
+     "brand": "Xiaomi",
+     "model": "13",
+     "price": 183999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-find-x7",
+     "brand": "Oppo",
+     "model": "Find X7",
+     "price": 159999,
+     "status": "Import"
+    },
+    {
+     "slug": "oppo-reno-10-pro",
+     "brand": "Oppo",
+     "model": "Reno 10 Pro",
+     "price": 119999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-x80-pro",
+     "brand": "Vivo",
+     "model": "X80 Pro",
+     "price": 149999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-x90",
+     "brand": "Vivo",
+     "model": "X90",
+     "price": 119999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
