@@ -3189,6 +3189,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "models": [
+    {
+     "slug": "xiaomi-14-pro",
+     "brand": "Xiaomi",
+     "model": "14 Pro",
+     "price": 183999,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-z-fold-5",
+     "brand": "Samsung",
+     "model": "Galaxy Z Fold 5",
+     "price": 399999,
+     "status": "Official"
+    },
+    {
+     "slug": "xiaomi-poco-f8-pro",
+     "brand": "Xiaomi",
+     "model": "Poco F8 Pro",
+     "price": 189999,
+     "status": "Import"
+    },
+    {
+     "slug": "realme-14-pro",
+     "brand": "Realme",
+     "model": "14 Pro",
+     "price": 98999,
+     "status": "Official"
+    },
+    {
+     "slug": "samsung-galaxy-z-flip-4",
+     "brand": "Samsung",
+     "model": "Galaxy Z Flip 4",
+     "price": 332999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-reno-7-pro",
+     "brand": "Oppo",
+     "model": "Reno 7 Pro",
+     "price": 102999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-x70-pro",
+     "brand": "Vivo",
+     "model": "X70 Pro",
+     "price": 139999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-narzo-50",
+     "brand": "Realme",
+     "model": "Narzo 50",
+     "price": 44999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-nord-ce-3-lite",
+     "brand": "OnePlus",
+     "model": "Nord CE 3 Lite",
+     "price": 79999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-8t",
+     "brand": "OnePlus",
+     "model": "8T",
+     "price": 99199,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oneplus-10t",
+     "brand": "OnePlus",
+     "model": "10T",
+     "price": 154999,
+     "status": "Official"
+    },
+    {
+     "slug": "google-pixel-6-pro",
+     "brand": "Google",
+     "model": "Pixel 6 Pro",
+     "price": 168000,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-se-2020",
+     "brand": "Apple",
+     "model": "iPhone SE 2020",
+     "price": 92499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-11t",
+     "brand": "Xiaomi",
+     "model": "11T",
+     "price": 79999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nothing-phone-1",
+     "brand": "Nothing",
+     "model": "Phone 1",
+     "price": 104999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-nord-ce-4-lite",
+     "brand": "OnePlus",
+     "model": "Nord CE 4 Lite",
+     "price": 83999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-nord-ce-2-lite",
+     "brand": "OnePlus",
+     "model": "Nord CE 2 Lite",
+     "price": 56000,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-y02t",
+     "brand": "Vivo",
+     "model": "Y02t",
+     "price": 24999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "honor-x5b-plus",
+     "brand": "Honor",
+     "model": "X5b Plus",
+     "price": 26999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-camon-30-pro",
+     "brand": "Tecno",
+     "model": "Camon 30 Pro",
+     "price": 99999,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
