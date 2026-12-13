@@ -3334,6 +3334,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "models": [
+    {
+     "slug": "infinix-hot-50-5g",
+     "brand": "Infinix",
+     "model": "Hot 50 5G",
+     "price": 41999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-x8c",
+     "brand": "Honor",
+     "model": "X8c",
+     "price": 57999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-magic-7-lite",
+     "brand": "Honor",
+     "model": "Magic 7 Lite",
+     "price": 141999,
+     "status": "Import"
+    },
+    {
+     "slug": "huawei-nova-12",
+     "brand": "Huawei",
+     "model": "Nova 12",
+     "price": 114999,
+     "status": "Import"
+    },
+    {
+     "slug": "huawei-nova-13-pro",
+     "brand": "Huawei",
+     "model": "Nova 13 Pro",
+     "price": 141999,
+     "status": "Import"
+    },
+    {
+     "slug": "tecno-spark-slim",
+     "brand": "Tecno",
+     "model": "Spark Slim",
+     "price": 43999,
+     "status": "Import"
+    },
+    {
+     "slug": "motorola-edge-50-ultra",
+     "brand": "Motorola",
+     "model": "Edge 50 Ultra",
+     "price": 249999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-14",
+     "brand": "Realme",
+     "model": "14",
+     "price": 99999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-10-pro",
+     "brand": "Realme",
+     "model": "10 Pro",
+     "price": 65999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "motorola-moto-g55",
+     "brand": "Motorola",
+     "model": "Moto G55",
+     "price": 43999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-reno-6-pro",
+     "brand": "Oppo",
+     "model": "Reno 6 Pro",
+     "price": 119999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-v23",
+     "brand": "Vivo",
+     "model": "V23",
+     "price": 99999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oneplus-9",
+     "brand": "OnePlus",
+     "model": "9",
+     "price": 130599,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-find-x5-pro",
+     "brand": "Oppo",
+     "model": "Find X5 Pro",
+     "price": 249999,
+     "status": "Import"
+    },
+    {
+     "slug": "apple-iphone-11-pro",
+     "brand": "Apple",
+     "model": "iPhone 11 Pro",
+     "price": 207799,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-xr",
+     "brand": "Apple",
+     "model": "iPhone XR",
+     "price": 151799,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "motorola-moto-g45-5g",
+     "brand": "Motorola",
+     "model": "Moto G45 5G",
+     "price": 39999,
+     "status": "Import"
+    },
+    {
+     "slug": "oppo-reno-9",
+     "brand": "Oppo",
+     "model": "Reno 9",
+     "price": 103999,
+     "status": "Import"
+    },
+    {
+     "slug": "oneplus-nord-n30",
+     "brand": "OnePlus",
+     "model": "Nord N30",
+     "price": 77499,
+     "status": "Import"
+    },
+    {
+     "slug": "vivo-t2",
+     "brand": "Vivo",
+     "model": "T2",
+     "price": 44999,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
