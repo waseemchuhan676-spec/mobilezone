@@ -3479,6 +3479,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "models": [
+    {
+     "slug": "honor-400",
+     "brand": "Honor",
+     "model": "400",
+     "price": 159999,
+     "status": "Import"
+    },
+    {
+     "slug": "honor-400-pro",
+     "brand": "Honor",
+     "model": "400 Pro",
+     "price": 219999,
+     "status": "Import"
+    },
+    {
+     "slug": "honor-magic-6-pro",
+     "brand": "Honor",
+     "model": "Magic 6 Pro",
+     "price": 187999,
+     "status": "Import"
+    },
+    {
+     "slug": "huawei-mate-60-pro",
+     "brand": "Huawei",
+     "model": "Mate 60 Pro",
+     "price": 274999,
+     "status": "Import"
+    },
+    {
+     "slug": "huawei-p60",
+     "brand": "Huawei",
+     "model": "P60",
+     "price": 124999,
+     "status": "Import"
+    },
+    {
+     "slug": "xiaomi-13-ultra",
+     "brand": "Xiaomi",
+     "model": "13 Ultra",
+     "price": 214999,
+     "status": "Import"
+    },
+    {
+     "slug": "vivo-v30-pro",
+     "brand": "Vivo",
+     "model": "V30 Pro",
+     "price": 169999,
+     "status": "Import"
+    },
+    {
+     "slug": "realme-narzo-70",
+     "brand": "Realme",
+     "model": "Narzo 70",
+     "price": 51999,
+     "status": "Import"
+    },
+    {
+     "slug": "infinix-gt-10-pro",
+     "brand": "Infinix",
+     "model": "GT 10 Pro",
+     "price": 79999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-find-x7-ultra",
+     "brand": "Oppo",
+     "model": "Find X7 Ultra",
+     "price": 238999,
+     "status": "Import"
+    },
+    {
+     "slug": "oppo-find-x6-pro",
+     "brand": "Oppo",
+     "model": "Find X6 Pro",
+     "price": 254999,
+     "status": "Import"
+    },
+    {
+     "slug": "oppo-f25-pro",
+     "brand": "Oppo",
+     "model": "F25 Pro",
+     "price": 79999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-x100",
+     "brand": "Vivo",
+     "model": "X100",
+     "price": 149999,
+     "status": "Import"
+    },
+    {
+     "slug": "vivo-t3",
+     "brand": "Vivo",
+     "model": "T3",
+     "price": 69999,
+     "status": "Import"
+    },
+    {
+     "slug": "vivo-v29-pro",
+     "brand": "Vivo",
+     "model": "V29 Pro",
+     "price": 153999,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-note-10-plus",
+     "brand": "Samsung",
+     "model": "Galaxy Note 10+",
+     "price": 189999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-s10-plus",
+     "brand": "Samsung",
+     "model": "Galaxy S10+",
+     "price": 164999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "honor-x9c-smart",
+     "brand": "Honor",
+     "model": "X9c Smart",
+     "price": 74999,
+     "status": "Import"
+    },
+    {
+     "slug": "google-pixel-9-pro-fold",
+     "brand": "Google",
+     "model": "Pixel 9 Pro Fold",
+     "price": 489999,
+     "status": "Import"
+    },
+    {
+     "slug": "apple-iphone-14-plus",
+     "brand": "Apple",
+     "model": "iPhone 14 Plus",
+     "price": 422999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
