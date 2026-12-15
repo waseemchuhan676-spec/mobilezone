@@ -3624,6 +3624,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "models": [
+    {
+     "slug": "sony-xperia-1-vii",
+     "brand": "Sony",
+     "model": "Xperia 1 VII",
+     "price": 249999,
+     "status": "Import"
+    },
+    {
+     "slug": "poco-m7-pro-5g",
+     "brand": "Poco",
+     "model": "M7 Pro 5G",
+     "price": 44999,
+     "status": "Import"
+    },
+    {
+     "slug": "itel-power-70",
+     "brand": "Itel",
+     "model": "Power 70",
+     "price": 24999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-11",
+     "brand": "OnePlus",
+     "model": "11",
+     "price": 147999,
+     "status": "Import"
+    },
+    {
+     "slug": "motorola-edge-60-fusion",
+     "brand": "Motorola",
+     "model": "Edge 60 Fusion",
+     "price": 147999,
+     "status": "Import"
+    },
+    {
+     "slug": "sony-xperia-10-vii",
+     "brand": "Sony",
+     "model": "Xperia 10 VII",
+     "price": 177999,
+     "status": "Import"
+    },
+    {
+     "slug": "motorola-moto-g86",
+     "brand": "Motorola",
+     "model": "Moto G86",
+     "price": 83999,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-note-10-lite",
+     "brand": "Samsung",
+     "model": "Galaxy Note 10 Lite",
+     "price": 99999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a30s",
+     "brand": "Samsung",
+     "model": "Galaxy A30s",
+     "price": 36999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "google-pixel-6a",
+     "brand": "Google",
+     "model": "Pixel 6a",
+     "price": 52000,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "honor-x8d",
+     "brand": "Honor",
+     "model": "X8d",
+     "price": 84999,
+     "status": "Official"
+    },
+    {
+     "slug": "huawei-nova-7i",
+     "brand": "Huawei",
+     "model": "Nova 7i",
+     "price": 41999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "nokia-g50",
+     "brand": "Nokia",
+     "model": "G50",
+     "price": 52999,
+     "status": "Official"
+    },
+    {
+     "slug": "honor-9x",
+     "brand": "Honor",
+     "model": "9X",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-y9-prime-2019",
+     "brand": "Huawei",
+     "model": "Y9 Prime 2019",
+     "price": 33999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y04",
+     "brand": "Vivo",
+     "model": "Y04",
+     "price": 30999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-a5x",
+     "brand": "Oppo",
+     "model": "A5x",
+     "price": 31999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-note-70",
+     "brand": "Realme",
+     "model": "Note 70",
+     "price": 44999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-note-12-vip",
+     "brand": "Infinix",
+     "model": "Note 12 VIP",
+     "price": 64999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-camon-18t",
+     "brand": "Tecno",
+     "model": "Camon 18T",
+     "price": 29999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
