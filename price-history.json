@@ -3769,6 +3769,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "models": [
+    {
+     "slug": "poco-x4-gt",
+     "brand": "Poco",
+     "model": "X4 GT",
+     "price": 54999,
+     "status": "Import"
+    },
+    {
+     "slug": "poco-f4-gt",
+     "brand": "Poco",
+     "model": "F4 GT",
+     "price": 99999,
+     "status": "Import"
+    },
+    {
+     "slug": "itel-a300-plus",
+     "brand": "Itel",
+     "model": "A300 Plus",
+     "price": 42999,
+     "status": "Official"
+    },
+    {
+     "slug": "oneplus-nord-3",
+     "brand": "OnePlus",
+     "model": "Nord 3",
+     "price": 94999,
+     "status": "Import"
+    },
+    {
+     "slug": "oneplus-10r",
+     "brand": "OnePlus",
+     "model": "10R",
+     "price": 94999,
+     "status": "Import"
+    },
+    {
+     "slug": "apple-iphone-13-pro-max",
+     "brand": "Apple",
+     "model": "iPhone 13 Pro Max",
+     "price": 373999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-14-pro-max",
+     "brand": "Apple",
+     "model": "iPhone 14 Pro Max",
+     "price": 565999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a30",
+     "brand": "Samsung",
+     "model": "Galaxy A30",
+     "price": 37999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-12-pro",
+     "brand": "Xiaomi",
+     "model": "12 Pro",
+     "price": 208999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-13",
+     "brand": "Realme",
+     "model": "13",
+     "price": 64999,
+     "status": "Import"
+    },
+    {
+     "slug": "oppo-a98",
+     "brand": "Oppo",
+     "model": "A98",
+     "price": 73999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-find-x8-pro",
+     "brand": "Oppo",
+     "model": "Find X8 Pro",
+     "price": 199999,
+     "status": "Import"
+    },
+    {
+     "slug": "vivo-x200-pro",
+     "brand": "Vivo",
+     "model": "X200 Pro",
+     "price": 329999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-zero-ultra",
+     "brand": "Infinix",
+     "model": "Zero Ultra",
+     "price": 99999,
+     "status": "Official"
+    },
+    {
+     "slug": "infinix-hot-20s",
+     "brand": "Infinix",
+     "model": "Hot 20S",
+     "price": 34999,
+     "status": "Official"
+    },
+    {
+     "slug": "tecno-pova-4-pro",
+     "brand": "Tecno",
+     "model": "Pova 4 Pro",
+     "price": 57999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-5t",
+     "brand": "Huawei",
+     "model": "Nova 5T",
+     "price": 65999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-y9s",
+     "brand": "Huawei",
+     "model": "Y9s",
+     "price": 40999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-8-pro",
+     "brand": "Realme",
+     "model": "8 Pro",
+     "price": 47999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a11",
+     "brand": "Samsung",
+     "model": "Galaxy A11",
+     "price": 18999,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
