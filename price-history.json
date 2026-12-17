@@ -3914,6 +3914,151 @@
      "status": "Discontinued"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "models": [
+    {
+     "slug": "sony-xperia-10-iii",
+     "brand": "Sony",
+     "model": "Xperia 10 III",
+     "price": 113999,
+     "status": "Import"
+    },
+    {
+     "slug": "poco-x6-pro",
+     "brand": "Poco",
+     "model": "X6 Pro",
+     "price": 129999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "poco-f6",
+     "brand": "Poco",
+     "model": "F6",
+     "price": 134999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-a49",
+     "brand": "Itel",
+     "model": "A49",
+     "price": 17999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "itel-s18",
+     "brand": "Itel",
+     "model": "S18",
+     "price": 18999,
+     "status": "Import"
+    },
+    {
+     "slug": "oneplus-nord-ce-3",
+     "brand": "OnePlus",
+     "model": "Nord CE 3",
+     "price": 83999,
+     "status": "Import"
+    },
+    {
+     "slug": "samsung-galaxy-m31",
+     "brand": "Samsung",
+     "model": "Galaxy M31",
+     "price": 44999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "apple-iphone-xs-max",
+     "brand": "Apple",
+     "model": "iPhone XS Max",
+     "price": 167499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a20s",
+     "brand": "Samsung",
+     "model": "Galaxy A20s",
+     "price": 30500,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "motorola-moto-g34",
+     "brand": "Motorola",
+     "model": "Moto G34",
+     "price": 31999,
+     "status": "Import"
+    },
+    {
+     "slug": "nokia-5-4",
+     "brand": "Nokia",
+     "model": "5.4",
+     "price": 31999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-smart-8-pro",
+     "brand": "Infinix",
+     "model": "Smart 8 Pro",
+     "price": 27999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "tecno-spark-7t",
+     "brand": "Tecno",
+     "model": "Spark 7T",
+     "price": 22499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "huawei-nova-10-se",
+     "brand": "Huawei",
+     "model": "Nova 10 SE",
+     "price": 49999,
+     "status": "Official"
+    },
+    {
+     "slug": "xiaomi-redmi-17",
+     "brand": "Xiaomi",
+     "model": "Redmi 17",
+     "price": 62999,
+     "status": "Official"
+    },
+    {
+     "slug": "xiaomi-redmi-note-17",
+     "brand": "Xiaomi",
+     "model": "Redmi Note 17",
+     "price": 119999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-reno-14f",
+     "brand": "Oppo",
+     "model": "Reno 14F",
+     "price": 99999,
+     "status": "Official"
+    },
+    {
+     "slug": "oppo-a6-pro",
+     "brand": "Oppo",
+     "model": "A6 Pro",
+     "price": 74999,
+     "status": "Official"
+    },
+    {
+     "slug": "vivo-y21d",
+     "brand": "Vivo",
+     "model": "Y21d",
+     "price": 49999,
+     "status": "Official"
+    },
+    {
+     "slug": "realme-c85-pro",
+     "brand": "Realme",
+     "model": "C85 Pro",
+     "price": 61999,
+     "status": "Official"
+    }
+   ]
   }
  ]
 }
