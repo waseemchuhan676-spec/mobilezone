@@ -4059,6 +4059,151 @@
      "status": "Official"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "models": [
+    {
+     "slug": "sony-xperia-1-iv",
+     "brand": "Sony",
+     "model": "Xperia 1 IV",
+     "price": 161999,
+     "status": "Import"
+    },
+    {
+     "slug": "poco-x3",
+     "brand": "Poco",
+     "model": "X3",
+     "price": 37999,
+     "status": "Import"
+    },
+    {
+     "slug": "itel-a27",
+     "brand": "Itel",
+     "model": "A27",
+     "price": 16499,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oneplus-nord-ce",
+     "brand": "OnePlus",
+     "model": "Nord CE",
+     "price": 78999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a10s",
+     "brand": "Samsung",
+     "model": "Galaxy A10s",
+     "price": 16999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "samsung-galaxy-a10",
+     "brand": "Samsung",
+     "model": "Galaxy A10",
+     "price": 21999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-c35",
+     "brand": "Realme",
+     "model": "C35",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-10-2022",
+     "brand": "Xiaomi",
+     "model": "Redmi 10 2022",
+     "price": 27399,
+     "status": "Import"
+    },
+    {
+     "slug": "tecno-spark-8t",
+     "brand": "Tecno",
+     "model": "Spark 8T",
+     "price": 23999,
+     "status": "Import"
+    },
+    {
+     "slug": "tecno-pop-7",
+     "brand": "Tecno",
+     "model": "Pop 7",
+     "price": 18999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "xiaomi-redmi-11-prime",
+     "brand": "Xiaomi",
+     "model": "Redmi 11 Prime",
+     "price": 38999,
+     "status": "Import"
+    },
+    {
+     "slug": "huawei-nova-8",
+     "brand": "Huawei",
+     "model": "Nova 8",
+     "price": 79999,
+     "status": "Import"
+    },
+    {
+     "slug": "google-pixel-5",
+     "brand": "Google",
+     "model": "Pixel 5",
+     "price": 49999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "oppo-a17k",
+     "brand": "Oppo",
+     "model": "A17k",
+     "price": 45999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "vivo-y02",
+     "brand": "Vivo",
+     "model": "Y02",
+     "price": 27999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "realme-c33",
+     "brand": "Realme",
+     "model": "C33",
+     "price": 44899,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "honor-x8",
+     "brand": "Honor",
+     "model": "X8",
+     "price": 42999,
+     "status": "Import"
+    },
+    {
+     "slug": "motorola-moto-g22",
+     "brand": "Motorola",
+     "model": "Moto G22",
+     "price": 27999,
+     "status": "Import"
+    },
+    {
+     "slug": "tecno-spark-9t",
+     "brand": "Tecno",
+     "model": "Spark 9T",
+     "price": 39999,
+     "status": "Discontinued"
+    },
+    {
+     "slug": "infinix-smart-6-plus",
+     "brand": "Infinix",
+     "model": "Smart 6 Plus",
+     "price": 34499,
+     "status": "Discontinued"
+    }
+   ]
   }
  ]
 }
